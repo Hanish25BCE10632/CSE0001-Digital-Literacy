@@ -40,7 +40,7 @@ These platforms help in building a professional online presence.
 - HackerRank problem solution
 - Google Form screenshot
 - Google Sheet responses
-- Form Link :- https://forms.gle/DS1ngaZfj7XzKhyV9
+- Google Form Link :- https://forms.gle/DS1ngaZfj7XzKhyV9
 - Google Sheet Link :- https://docs.google.com/spreadsheets/d/1DZIVhlpCY-_WYHBcdpL9iCkIYZBNYlhWDnPyb3gVmQk/edit?usp=sharing
 
 These tools help in coding practice and collaboration.
