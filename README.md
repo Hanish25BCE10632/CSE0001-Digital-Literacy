@@ -2,8 +2,11 @@
 
 ## Name: Hanish Singla  
 ## Registration Number: 25BCE10632  
+## Course Code: CSE0001
+## Course Title: Digital Literacy
 ## Branch: Computer Science and Engineering  
 ## Year: First Year  
+## Date: 22 March 2026
 
 
 ---
