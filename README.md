@@ -64,7 +64,7 @@ This task focuses on professional communication and responsible social media usa
 
 This task helps in understanding online threats and how to stay safe in the digital world.
 
-
+---
 
 ## 📂 Project Structure
 
