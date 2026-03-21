@@ -1,5 +1,4 @@
 # Digital Literacy Project
-This project was created as part of the CSE0001 Digital Literacy course at VIT Bhopal University.
 
 ## Name: Hanish Singla  
 ## Registration Number: 25BCE10632  
@@ -10,7 +9,7 @@ This project was created as part of the CSE0001 Digital Literacy course at VIT B
 ---
 
 ## 📌 Project Overview
-This project focuses on building digital literacy skills, including online presence, communication, coding platforms, and cyber safety.
+This project was created as part of the CSE0001 Digital Literacy course at VIT Bhopal University. This project focuses on building digital literacy skills, including online presence, communication, coding platforms, and cyber safety.
 
 ---
 
